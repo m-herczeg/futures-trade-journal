@@ -38,8 +38,6 @@ python journal.py
 
 ## About
 
-## About
-
 Former CME futures and options trader (2 years) and MSc Finance student at
 Université des Antilles, available from February 2027 for roles in trading,
 risk control or middle office in the Nordics.
